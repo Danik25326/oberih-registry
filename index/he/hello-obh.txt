@@ -1,0 +1,2 @@
+# oberih registry index: версія sha256 ok|yanked [залежності]
+0.1.0 9b651373240c90f10f74461ba3006bf454260ceb4e2a6c27b710530685708ae4 ok
