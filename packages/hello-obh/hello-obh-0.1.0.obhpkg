@@ -1,0 +1,17 @@
+OBHPKG 1
+FILE 91 oberih.toml
+[package]
+name    = "hello-obh"
+version = "0.1.0"
+entry   = "src/main.obh"
+
+[dependencies]
+
+FILE 136 src/main.obh
+// hello-obh: точка входу проєкту.
+
+fn main() -> Number {
+    println("Привіт від hello-obh!")
+    return 0
+}
+
